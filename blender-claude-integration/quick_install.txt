@@ -1,0 +1,19 @@
+# 复制这些代码到 Blender Python Console，一次一行执行：
+
+import bpy
+import os
+
+# 第1行：定义路径
+addon_path = "/Users/zoubenjia/personal-projects/3d/blender-claude-integration/addon.py"
+
+# 第2行：安装插件
+bpy.ops.preferences.addon_install(filepath=addon_path)
+
+# 第3行：启用插件
+bpy.ops.preferences.addon_enable(module="addon")
+
+# 第4行：保存设置
+bpy.ops.wm.save_userpref()
+
+# 第5行：确认
+print("✅ 安装完成！现在按 N 键应该能看到 BlenderMCP 标签")

@@ -1,0 +1,8 @@
+{
+  "type": "machine",
+  "name": "Ender3V3SE_fix",
+  "from": "User",
+  "instantiation": "true",
+  "inherits": "Creality Ender-3 V3 SE 0.4 nozzle",
+  "layer_gcode": "G92 E0"
+}

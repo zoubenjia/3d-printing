@@ -1,0 +1,4 @@
+CLAUDE.md
+CLAUDE.md.backup.*
+__pycache__/
+*.pyc
